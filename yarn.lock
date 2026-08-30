@@ -9645,7 +9645,11 @@ __metadata:
     svgo: "npm:^3.3.3"
     typescript: "npm:6.0.3"
   peerDependencies:
+    "@types/react": "*"
     react: "*"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
   languageName: unknown
   linkType: soft
 
